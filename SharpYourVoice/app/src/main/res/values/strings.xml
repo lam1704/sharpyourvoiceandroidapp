@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">SharpYourVoice</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_thread">Thread</string>
+    <string name="nav_playlist">Playlist</string>
+    <string name="nav_add_playlist">Add Playlist</string>
+</resources>

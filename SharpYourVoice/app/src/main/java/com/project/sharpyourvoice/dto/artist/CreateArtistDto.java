@@ -1,0 +1,39 @@
+package com.project.sharpyourvoice.dto.artist;
+
+import com.google.gson.annotations.SerializedName;
+
+public class CreateArtistDto {
+
+    @SerializedName("name")
+    private String name;
+
+    @SerializedName("bio")
+    private String bio;
+
+    @SerializedName("profileImageURL")
+    private String profileImageURL;
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public String getBio() {
+        return bio;
+    }
+
+    public void setBio(String bio) {
+        this.bio = bio;
+    }
+
+    public String getProfileImageURL() {
+        return profileImageURL;
+    }
+
+    public void setProfileImageURL(String profileImageURL) {
+        this.profileImageURL = profileImageURL;
+    }
+}

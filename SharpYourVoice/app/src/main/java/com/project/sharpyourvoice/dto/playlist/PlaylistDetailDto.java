@@ -1,0 +1,75 @@
+package com.project.sharpyourvoice.dto.playlist;
+
+import com.google.gson.annotations.SerializedName;
+import com.project.sharpyourvoice.dto.track.TrackDto;
+
+import java.util.List;
+
+public class PlaylistDetailDto {
+
+    @SerializedName("playlistID")
+    private int playlistID;
+
+    @SerializedName("owner")
+    private String owner;
+
+    @SerializedName("name")
+    private String name;
+
+    @SerializedName("description")
+    private String description;
+
+    @SerializedName("coverImageURL")
+    private String coverImageURL;
+
+    @SerializedName("tracks")
+    private List<TrackDto> tracks;
+
+    public int getPlaylistID() {
+        return playlistID;
+    }
+
+    public void setPlaylistID(int playlistID) {
+        this.playlistID = playlistID;
+    }
+
+    public String getOwner() {
+        return owner;
+    }
+
+    public void setOwner(String owner) {
+        this.owner = owner;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public String getDescription() {
+        return description;
+    }
+
+    public void setDescription(String description) {
+        this.description = description;
+    }
+
+    public String getCoverImageURL() {
+        return coverImageURL;
+    }
+
+    public void setCoverImageURL(String coverImageURL) {
+        this.coverImageURL = coverImageURL;
+    }
+
+    public List<TrackDto> getTracks() {
+        return tracks;
+    }
+
+    public void setTracks(List<TrackDto> tracks) {
+        this.tracks = tracks;
+    }
+}

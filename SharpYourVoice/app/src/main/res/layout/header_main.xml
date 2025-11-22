@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp"
+    android:background="@android:color/white">
+
+    <ImageView
+        android:id="@+id/profile_icon"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="16dp"
+        android:src="@drawable/ic_profile_placeholder"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:contentDescription="User Profile" />
+
+    <LinearLayout
+        android:id="@+id/tab_group"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        app:layout_constraintStart_toEndOf="@id/profile_icon"
+        app:layout_constraintEnd_toStartOf="@id/notification_icon"
+        app:layout_constraintTop_toTopOf="@id/profile_icon"
+        app:layout_constraintBottom_toBottomOf="@id/profile_icon">
+
+        <TextView
+            style="@style/TrackTabActive"
+            android:text="All Track"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/bg_tab_active_dark"/>
+        <TextView
+            style="@style/TrackTabInactive"
+            android:text="Liked Track"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/bg_tab_inactive_light_border"/>
+        <TextView
+            style="@style/TrackTabInactive"
+            android:text="Practice"
+            android:background="@drawable/bg_tab_inactive_light_border"/>
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/notification_icon"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_marginEnd="16dp"
+        android:src="@drawable/ic_notification"
+        app:tint="#666666"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/profile_icon"
+        app:layout_constraintBottom_toBottomOf="@id/profile_icon"
+        android:contentDescription="Notifications" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
